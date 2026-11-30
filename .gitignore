@@ -2,3 +2,5 @@ node_modules/
 .env
 .env.*
 
+# Generated room photos (R1–R6 sessions and R/D random shots). Large; keep them local.
+samples/out/R/

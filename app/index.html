@@ -24,14 +24,17 @@
       <video id="video" playsinline muted></video>
       <img id="still" alt="" hidden>
       <canvas id="overlay"></canvas>
-      <div id="stageHint" class="stage-hint">Zapni kameru, nebo nahraj obrázek či video pro test.</div>
+      <div id="stageHint" class="stage-hint">Po Startu se zapne kamera. Televizi najdu sám – zelený rámeček ukáže, že ji mám.</div>
     </div>
-    <div class="toolbar">
-      <button id="btnCamera" class="btn">📷 Kamera</button>
-      <label class="btn file">🖼️ Testovací soubor<input id="fileInput" type="file" accept="image/*,video/*" multiple hidden></label>
-      <button id="btnCorners" class="btn">⌗ Rohy TV</button>
-      <button id="btnPhoneRoi" class="btn toggle" aria-pressed="false">📱 Telefon</button>
-      <button id="btnRun" class="btn primary" disabled>▶ Číst</button>
+    <button id="btnRun" class="btn primary start">▶ Start</button>
+    <p id="autoStatus" class="auto-status" aria-live="polite">Namiř mobil na televizi a klepni na Start.</p>
+    <div class="toolbar secondary">
+      <label class="btn small file">🖼️ Zkusit na souboru<input id="fileInput" type="file" accept="image/*,video/*" multiple hidden></label>
+      <span class="manual-tools" hidden>
+        <button id="btnCamera" class="btn small">📷 Kamera</button>
+        <button id="btnCorners" class="btn small">⌗ Rohy TV</button>
+        <button id="btnPhoneRoi" class="btn small toggle" aria-pressed="false">📱 Telefon</button>
+      </span>
     </div>
     <p id="cornerHint" class="hint" hidden>Klepni postupně na 4 rohy obrazovky TV (pořadí nevadí). Zrušení: znovu „Rohy TV“.</p>
     <details class="debug">
@@ -72,6 +75,12 @@
       <label>Shrnout posledních (min) <input name="windowMin" type="number" min="1" max="120"></label>
     </fieldset>
     <fieldset>
+      <legend>Režim</legend>
+      <label class="row"><input name="phoneAuto" type="checkbox"> Číst i telefon / SMS ve hře</label>
+      <label class="row"><input name="manual" type="checkbox"> Ruční režim – rohy TV a oblasti nastavím sám (záloha, když automatika nezabere)</label>
+      <small>Automaticky: průběžně hledám obrazovku TV, narovnám ji a čtu jen místa, kde je text.</small>
+    </fieldset>
+    <fieldset>
       <legend>Čtení textu</legend>
       <label>Automatická pauza po (s bez nového textu, 0 = vypnuto) <input name="autoPauseSec" type="number" min="0" max="120"></label>
       <label>Stabilizace – stejný text v N snímcích <input name="stableFrames" type="number" min="1" max="6"></label>
@@ -83,7 +92,7 @@
       <label>Testovací video: krok (s videa na snímek) <input name="videoStep" type="number" min="0.1" max="5" step="0.1"></label>
       <label>Testovací soubor: snímků na obrázek <input name="holdTicks" type="number" min="1" max="10"></label>
     </fieldset>
-    <button type="button" id="btnResetRoi" class="btn small">Obnovit výchozí oblasti</button>
+    <button type="button" id="btnResetRoi" class="btn small">Obnovit výchozí oblasti (ruční režim)</button>
   </form>
 </dialog>
 

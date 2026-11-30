@@ -1,4 +1,4 @@
-// End-to-end test aplikace v headless Chrome: testovací režim (nahrané snímky), klepnutí 4 rohů TV,
+// End-to-end test RUČNÍHO režimu v headless Chrome: testovací režim (nahrané snímky), klepnutí 4 rohů TV,
 // OCR → stabilizace → deduplikace → záznam, pak „Pauza – shrň“ s mockovaným LLM a bez klíče.
 import { chromium } from 'playwright';
 import fs from 'node:fs'; import path from 'node:path';
@@ -20,7 +20,7 @@ async function newPage() {
   await page.addInitScript(() => {
     if (!localStorage.getItem('odez.seeded')) {
       localStorage.setItem('odez.seeded', '1');
-      localStorage.setItem('odez.settings', JSON.stringify({ intervalMs: 0, holdTicks: 1, stableFrames: 2 }));
+      localStorage.setItem('odez.settings', JSON.stringify({ intervalMs: 0, holdTicks: 1, stableFrames: 2, manual: true })); // ruční režim (srovnání)
       localStorage.setItem('odez.rois', JSON.stringify({ phoneOn: true }));
     }
   });
@@ -41,7 +41,7 @@ for (const lv of levels) {
   if (lv === levels[0]) await page.screenshot({ path: `${SHOTS}/01-start.png` });
   const files = L.files.map(f => path.resolve(`samples/out/L${lv}/${f}`));
   await page.setInputFiles('#fileInput', files);
-  await page.waitForFunction(() => !document.querySelector('#btnRun').disabled);
+  await page.waitForFunction(() => !!window.odez.state.source);
   if (L.corners) await tapCorners(page, L.corners, L.res);
   if (lv === 3) await page.screenshot({ path: `${SHOTS}/02-rohy-tv-a-oblasti.png` });
   const t = Date.now();
@@ -124,7 +124,7 @@ for (const lv of levels) {
 if (fs.existsSync('samples/out/L2.webm')) {
   const { ctx, page } = await newPage();
   await page.setInputFiles('#fileInput', path.resolve('samples/out/L2.webm'));
-  await page.waitForFunction(() => !document.querySelector('#btnRun').disabled);
+  await page.waitForFunction(() => !!window.odez.state.source);
   await tapCorners(page, truth.levels[2].corners, truth.levels[2].res);
   await page.click('#btnRun');
   await page.waitForFunction(() => document.body.dataset.done === '1', null, { timeout: 300000 });

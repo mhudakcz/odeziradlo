@@ -133,3 +133,13 @@ describe('jmenovka', () => {
   it('nečitelná jmenovka se zahodí', () => expect(cleanOcrBlock('vow tone] I oo\nBe careful near the river. Wolves have been seen').text).toBe('Be careful near the river. Wolves have been seen'));
   it('1 → I', () => expect(cleanOcrBlock('1 will wait for you at the inn').text).toBe('I will wait for you at the inn'));
 });
+
+import { phoneTextFromBlocks } from '../app/js/core.js';
+describe('phoneTextFromBlocks', () => {
+  it('rozdělí bubliny podle mezer mezi řádky i z jednoho bloku', () => {
+    const L = (t, y0, y1) => ({ text: t, bbox: { y0, y1 } });
+    const blocks = [{ paragraphs: [{ lines: [L('Cal', 0, 30), L('Hey, the boat guy', 80, 110), L('wants cash only.', 115, 145), L('Meet him at pier 9', 200, 230)] }] }];
+    expect(phoneTextFromBlocks(blocks)).toBe('Cal\n\nHey, the boat guy\nwants cash only.\n\nMeet him at pier 9');
+    expect(phoneTextFromBlocks([])).toBe('');
+  });
+});

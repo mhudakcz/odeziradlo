@@ -6,13 +6,22 @@ Mobilní webová aplikace (PWA): telefon míří kamerou na televizi, průběžn
 
 ## Jak to funguje
 
-1. **Zdroj obrazu** – zadní kamera telefonu (`getUserMedia`), nebo **testovací soubor**
-   (obrázky nebo video), takže to jde zkoušet i bez televize.
-2. **Rohy TV** – jednou klepneš na 4 rohy obrazovky. Aplikace spočítá homografii a každý snímek
-   před OCR **narovná** (kamera z gauče vidí TV šikmo). Oblasti se pak zadávají v souřadnicích obrazovky,
-   takže sedí, i když je telefon nakřivo.
-3. **Oblasti (ROI)** – žlutá = titulky/dialog, tyrkysová = displej herního telefonu (volitelně, tlačítko 📱).
-   Táhnutím se posouvají, čtvereček v rohu mění velikost.
+1. **Start** – jedno velké tlačítko. Zapne zadní kameru telefonu (`getUserMedia`) a začne číst.
+   Pro zkoušení bez televize jde nahrát **testovací soubor** (obrázky nebo video).
+2. **Automatické nalezení TV** (výchozí) – každý snímek se zmenší (~400 px) a ve Web Workeru se hledá obrazovka:
+   několik globálních prahů + „tmavé čáry“ (pixel výrazně tmavší než šedotónové uzavření okolí = tenký rámeček TV),
+   komponenty → konvexní obal → čtyřúhelník → skóre (podíl bodů na hranách, kde jas prudce klesne do tmavého rámečku,
+   poměr stran ~16:9 i v perspektivě, velikost, vyplnění). Vítěz se zpřesní po normálách hran ve vyšším rozlišení
+   (proložení přímek, průsečíky). Mezi snímky se poloha vyhlazuje; když je TV zaměřená, jen se levně ověří hrany
+   a plné hledání běží jen občas. Zelený rámeček = TV zaměřená. Když TV nenajde, čte se celý obraz.
+   Bez OpenCV – čistý JavaScript (~25 kB), nic navíc se nestahuje.
+3. **Narovnání a hledání textu** – nalezená obrazovka se narovná homografií na 640×360 a v ní se hledají řádky
+   textu: morfologický gradient → práh → odstranění dlouhých tenkých rovných hran (rámečky oken) →
+   vodorovné uzavření → komponenty → rozdělení slepených řádků → filtr (výška, hustota, střídání tahů písmen).
+   Řádky ve spodní části = **titulky/dialog** (oblast se rozšíří souměrně ke středu), světlý obdélník na výšku
+   s tmavým rámečkem a textem = **herní telefon**. OCR běží jen na těchto oblastech (rychlejší, méně smetí);
+   když se text nenajde, občas se zkusí výchozí pás dole.
+   **Ruční režim** (klepnutí 4 rohů TV a tažení oblastí) zůstává jako záloha v ⚙︎ Nastavení.
 4. **Předzpracování** – výřez + narovnání, zvětšení (malý telefon v dálce se zvětší víc), šedá, odšumění,
    doostření (unsharp mask), vyrovnání odlesku/nerovnoměrného světla (odečtení pozadí), roztažení kontrastu a práh
    (Otsu, adaptivní, nebo jen šedá). Režim **Automaticky** občas vyzkouší všechny kombinace
@@ -39,16 +48,30 @@ jinak (např. Safari na iPhonu) se ukáže přečtený originál.
 npm install
 npm test                         # unit testy (Vitest): deduplikace, stabilizace, mluvčí, telefon, homografie, LLM mock
 python3 samples/gen.py           # vygeneruje testovací snímky: L0 čisté + L1–L4 „mobil fotí TV“
-node e2e/bench.mjs               # přesnost OCR podle úrovně zhoršení × předzpracování × narovnání
-node e2e/app.e2e.mjs             # celá aplikace v headless Chrome (testovací režim, klepnutí rohů, mock LLM, screenshoty)
+python3 samples/gen.py room      # jen fotky místnosti: R1–R6 (sezení po 25 snímcích) + R/D (60 náhodných fotek)
+node e2e/bench.mjs               # přesnost OCR podle úrovně zhoršení × předzpracování × narovnání (ruční rohy)
+node e2e/detect.bench.mjs        # detekce TV: IoU nalezeného čtyřúhelníku proti pravdě → reports/detect.json
+node e2e/auto.e2e.mjs            # AUTOMATICKÝ režim bez ručního zásahu (jen Start) na R1–R6 a L0–L4 → reports/auto-e2e.json
+node e2e/app.e2e.mjs             # ruční režim (klepnutí rohů), mock LLM, screenshoty → reports/e2e.json
 node e2e/serve.mjs 8123          # lokální server → http://127.0.0.1:8123/app/
 ```
+
+Fotky místnosti (R): TV s tmavým rámečkem ve 3D perspektivě (natočení až ±40°), různé vzdálenosti (TV 30–92 % šířky),
+mobil na výšku, rušivé světlé objekty (okno, rozsvícená lampa, obraz na zdi, police), rozmazání, pohybová neostrost,
+šum, moaré, odlesk na lesklé obrazovce, přeexponovaná obrazovka v tmavém pokoji, JPEG. Pravda = rohy obrazovky pro každý snímek.
 
 Úrovně testovacích snímků (L1–L4 jsou primární sada, L0 jen srovnání):
 perspektiva/natočení, moaré, rozmazání, šum, odlesk, nerovnoměrné světlo, nízké rozlišení a JPEG artefakty,
 od mírných (L1, 1920×1080) po extrémní (L4, 720×405).
 
 ## Omezení
+
+- **Automatické hledání TV** spoléhá na tmavý rámeček kolem jasné obrazovky. Selže, když rámeček splyne s okolím
+  (lampa nebo okno přímo u hrany TV, televize bez rámečku na tmavé stěně v tmavém pokoji), když je TV oříznutá
+  okrajem záběru z víc než jedné strany, nebo u černých pruhů nahoře/dole (filmové scény) – pak může zaměřit jen obraz bez pruhů.
+  Zarámovaný obraz na zdi podobné velikosti jako TV ji může zmást. Pak pomůže ruční režim v Nastavení.
+- **Hledání textu** je laděné na titulky ve spodní části obrazu a telefon jako světlý obdélník. Text nahoře
+  uprostřed (úkoly, HUD) se nečte; telefon s tmavým displejem nebo silně rozmazaný se nemusí najít.
 
 - **Kvalita kamery a vzdálenost** rozhodují nejvíc. Písmo by mělo mít na fotce aspoň ~10–12 px;
   při nízkém rozlišení + rozmazání (úroveň L4) OCR prakticky nečte. Stativ a ostření na TV pomůžou víc než cokoli v kódu.
@@ -71,5 +94,6 @@ na iPhonu pak Safari → Sdílet → Přidat na plochu.
 ## Struktura
 
 - `app/` – samotná aplikace (statická, bez buildu): `index.html`, `style.css`, `js/core.js` (logika), `js/imageproc.js`
-  (předzpracování, narovnání), `js/llm.js` (backend shrnutí), `js/app.js` (UI), `sw.js`, `manifest.webmanifest`, `vendor/` (Tesseract.js)
+  (předzpracování, narovnání), `js/tvdetect.js` (detekce TV, sledování, hledání textu), `js/detect.worker.js` + `js/detector.js`
+  (běh ve Web Workeru, záloha na hlavním vlákně), `js/llm.js` (backend shrnutí), `js/app.js` (UI), `sw.js`, `manifest.webmanifest`, `vendor/` (Tesseract.js)
 - `tests/` – unit testy, `e2e/` – headless testy a benchmark, `samples/` – generátor testovacích snímků, `reports/` – výsledky, `screens/` – screenshoty

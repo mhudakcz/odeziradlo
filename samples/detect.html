@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><title>detect bench</title>
+<script type="module">
+import { toGray, detectScreen, AutoScreen, polyIoU } from '../app/js/tvdetect.js';
+// stejně jako aplikace: snímek ≤1920 px → zmenšená kopie ≤800 px pro detekci
+async function loadSmall(url) {
+  const im = new Image(); im.src = url; await im.decode();
+  const k = Math.min(1, 1920 / im.naturalWidth);
+  const a = document.createElement('canvas'); a.width = Math.round(im.naturalWidth * k); a.height = Math.round(im.naturalHeight * k);
+  a.getContext('2d').drawImage(im, 0, 0, a.width, a.height);
+  const k2 = Math.min(1, 800 / Math.max(a.width, a.height));
+  const b = document.createElement('canvas'); b.width = Math.round(a.width * k2); b.height = Math.round(a.height * k2);
+  const x = b.getContext('2d', { willReadFrequently: true }); x.drawImage(a, 0, 0, b.width, b.height);
+  return x.getImageData(0, 0, b.width, b.height);
+}
+// jednotlivé snímky bez historie
+window.single = async (url, truthN) => {
+  const f = await loadSmall(url); const t = performance.now();
+  const d = detectScreen(toGray(f));
+  return { ms: performance.now() - t, iou: d.quad && truthN ? polyIoU(d.quad, truthN) : 0, found: !!d.quad, info: d.info || null };
+};
+// sezení: postupně se sledováním (jako v aplikaci)
+window.session = async (urls, truthsN) => {
+  const auto = new AutoScreen(); const out = [];
+  for (let i = 0; i < urls.length; i++) {
+    const f = await loadSmall(urls[i]); const t = performance.now();
+    const r = auto.process(f);
+    out.push({ ms: performance.now() - t, status: r.status, verified: r.verified, iou: r.quad ? polyIoU(r.quad, truthsN[i]) : 0, dialog: !!r.rois.dialog, phone: !!r.rois.phone });
+  }
+  return out;
+};
+window.ready = true;
+</script>

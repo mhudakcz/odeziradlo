@@ -266,3 +266,17 @@ export class MultiStabilizer {
     return accepted;
   }
 }
+
+// Text displeje telefonu z výstupu Tesseractu (blocks → paragraphs → lines s bbox): odstavce podle mezer mezi řádky.
+// Nezávisí na tom, jestli OCR samo odstavce rozdělilo (PSM 6 vrací jeden blok).
+export function phoneTextFromBlocks(blocks) {
+  const lines = [];
+  for (const b of blocks || []) for (const p of b.paragraphs || []) for (const l of p.lines || [])
+    if (l.text && l.text.trim()) lines.push({ t: l.text.trim(), y0: l.bbox.y0, y1: l.bbox.y1 });
+  if (!lines.length) return '';
+  lines.sort((a, b) => a.y0 - b.y0);
+  const hs = lines.map(l => l.y1 - l.y0).sort((a, b) => a - b), mh = hs[hs.length >> 1] || 1;
+  let out = lines[0].t;
+  for (let i = 1; i < lines.length; i++) out += (lines[i].y0 - lines[i - 1].y1 > 0.6 * mh ? '\n\n' : '\n') + lines[i].t;
+  return out;
+}

@@ -210,3 +210,7 @@ Záznam:
 #7 [00:47] [TELEFON od Cal] Hey, the boast guy wants cash only.
 #8 [00:49] Jason: Boring I can do. Give me an hour and 
 ```
+
+## Automatický režim (detekce TV)
+
+Výsledky automatického režimu (detekce TV, IoU, end-to-end bez ručního zadání vs. ruční rohy) jsou v [AUTO.md](AUTO.md).

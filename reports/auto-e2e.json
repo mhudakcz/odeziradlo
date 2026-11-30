@@ -1,0 +1,984 @@
+{
+ "url": "http://127.0.0.1:35463/app/",
+ "sets": {
+  "R1": {
+   "frames": 25,
+   "seconds": 36.9,
+   "entries": 11,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 97,
+      "text": 72
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Me said the old bridge to the Forest collapsed last night.",
+     "acc": 0.982,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks oF Aour From the mill.",
+     "acc": 0.976,
+     "speakerOk": true
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be careful near the river. Wolves hove been seen ofFter sunset.",
+     "acc": 0.95,
+     "speakerOk": true
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you aot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "speakerOk": true
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Hey, the boat guy wants cash only.",
+     "acc": 1
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Cal: Meet him at pier 9 after midnight.",
+     "acc": 1
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's cousin again.",
+     "acc": 1
+    }
+   ],
+   "extra": [],
+   "dialogFound": "8/8",
+   "dialogMeanAcc": 0.982,
+   "speakerOk": "5/8",
+   "phoneFound": "3/3",
+   "phoneMeanAcc": 1,
+   "extraEntries": 0
+  },
+  "R2": {
+   "frames": 25,
+   "seconds": 26.8,
+   "entries": 10,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 92,
+      "text": 61
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, You finally woke up! The village elder wants to see you right awcy.:",
+     "acc": 0.985,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "Na: He scald the old bridge to the Forest collapsed last night.",
+     "acc": 0.965,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Rour From the mill",
+     "acc": 0.976,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Ee careful near the river. Wolves have been seen after sunset.",
+     "acc": 0.983,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "Mra: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: LUCIA\" We need a car that nobody will recognize. Something boring.",
+     "acc": 0.895,
+     "speakerOk": false
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jascn: Boring I can do: Give me an hour;jand meet me at the marina:",
+     "acc": 0.982,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Mra: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.07,
+     "speakerOk": false
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Hey, the boat guy wants cash only.",
+     "acc": 1
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Cal: Meet him at pier 9 after midnight.",
+     "acc": 1
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's cousin again,",
+     "acc": 1
+    }
+   ],
+   "extra": [],
+   "dialogFound": "7/8",
+   "dialogMeanAcc": 0.855,
+   "speakerOk": "2/8",
+   "phoneFound": "3/3",
+   "phoneMeanAcc": 1,
+   "extraEntries": 0
+  },
+  "R3": {
+   "frames": 25,
+   "seconds": 38,
+   "entries": 11,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 110,
+      "text": 75
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right I away.",
+     "acc": 0.941,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after sunset,",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "speakerOk": true
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Mey the boast guy wants cash only.",
+     "acc": 0.938
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Ca: Meet lym at prer 9 after meadreght",
+     "acc": 0.788
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's COUSIN AQEN.",
+     "acc": 0.9
+    }
+   ],
+   "extra": [],
+   "dialogFound": "8/8",
+   "dialogMeanAcc": 0.99,
+   "speakerOk": "3/8",
+   "phoneFound": "2/3",
+   "phoneMeanAcc": 0.875,
+   "extraEntries": 0
+  },
+  "R4": {
+   "frames": 25,
+   "seconds": 46,
+   "entries": 7,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 109,
+      "text": 79
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Anally woke up! The village sider wants To see you \"ght away. I",
+     "acc": 0.882,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Ne said the old bridge to the Forest collapsed nat Nght.",
+     "acc": 0.93,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Pease bring three socks of Aour From the mill",
+     "acc": 0.953,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Lucia: We need a car thot nobody wil recogne Sometnng borng",
+     "acc": 0.283,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "Mira: J will walt For you ot the inn. Don't Forget the intern",
+     "acc": 0.907,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car thot nobody wil recogne Sometnng borng",
+     "acc": 0.877,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring 1 €an do Give me an hout and meet me at the Marna I:",
+     "acc": 0.895,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: LUCIA ANd keep yout phone on thes trne I'm secous.",
+     "acc": 0.721,
+     "speakerOk": false
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "(nic)",
+     "acc": 0
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "(nic)",
+     "acc": 0
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "(nic)",
+     "acc": 0
+    }
+   ],
+   "extra": [],
+   "dialogFound": "6/8",
+   "dialogMeanAcc": 0.806,
+   "speakerOk": "3/8",
+   "phoneFound": "0/3",
+   "phoneMeanAcc": 0,
+   "extraEntries": 0
+  },
+  "R5": {
+   "frames": 25,
+   "seconds": 33.2,
+   "entries": 11,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 93,
+      "text": 66
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh. you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: B8¢ careful near the river. Wolves have been seen after sunset.",
+     "acc": 0.983,
+     "speakerOk": true
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "speakerOk": true
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Hey, the boat guy wants cash only.",
+     "acc": 1
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Cal: Meet him at pier 9 after midnight.",
+     "acc": 1
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's cousin again,",
+     "acc": 1
+    }
+   ],
+   "extra": [],
+   "dialogFound": "8/8",
+   "dialogMeanAcc": 0.991,
+   "speakerOk": "4/8",
+   "phoneFound": "3/3",
+   "phoneMeanAcc": 1,
+   "extraEntries": 0
+  },
+  "R6": {
+   "frames": 25,
+   "seconds": 49.4,
+   "entries": 8,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 98,
+      "text": 68
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh. you Rnally woke up! The village elder wants to see you right: away.",
+     "acc": 0.971,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three socks of Aour From the mill.",
+     "acc": 0.965,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after sunset.",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will walt For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.963,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: Be careful near the river. Wolves have been seen after sunset.",
+     "acc": 0.211,
+     "speakerOk": false
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "∅: I will walt For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.298,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: I will walt For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.07,
+     "speakerOk": false
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Hey, the boat guy wants cash only.",
+     "acc": 1
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Cal: Meet vm at pler 9 after meadnught",
+     "acc": 0.818
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's COUSIN again,",
+     "acc": 1
+    }
+   ],
+   "extra": [],
+   "dialogFound": "5/8",
+   "dialogMeanAcc": 0.685,
+   "speakerOk": "0/8",
+   "phoneFound": "3/3",
+   "phoneMeanAcc": 0.939,
+   "extraEntries": 0
+  },
+  "L0": {
+   "frames": 25,
+   "seconds": 28.7,
+   "entries": 11,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "searching",
+     "ms": {
+      "detect": 262,
+      "text": 47
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Anally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Me said the old bridge to the Forest collapsed lost night.",
+     "acc": 0.965,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Tomo: Troveler, our supplies are running low. Please bring three socks oF Flour From the mill.",
+     "acc": 0.976,
+     "speakerOk": true
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be coreful near the river. Wolves hove been seen after sunset. I",
+     "acc": 0.933,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lontern!",
+     "acc": 0.981,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the MEIER",
+     "acc": 0.93,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "speakerOk": true
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Hey, the boat guy wants cash only.",
+     "acc": 1
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Cal: Meet him at pier 9 after midnight.",
+     "acc": 1
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's cousin again.",
+     "acc": 1
+    }
+   ],
+   "extra": [],
+   "dialogFound": "8/8",
+   "dialogMeanAcc": 0.969,
+   "speakerOk": "4/8",
+   "phoneFound": "3/3",
+   "phoneMeanAcc": 1,
+   "extraEntries": 0
+  },
+  "L1": {
+   "frames": 25,
+   "seconds": 38.6,
+   "entries": 11,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 93,
+      "text": 66
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Anally woke up! The villoge elder wants to see you right awoy.",
+     "acc": 0.941,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Me said the old bridge to the Forest collapsed last night.",
+     "acc": 0.982,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Traveler, our supplies are running low. Please bring three socks of Flour From the mill.",
+     "acc": 0.988,
+     "speakerOk": true
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Eider Toma: Be coreFul near the river. Wolves hove been seen after sunset.",
+     "acc": 0.967,
+     "speakerOk": true
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "speakerOk": true
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Hey, the boat guy wants cash only.",
+     "acc": 1
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Cal: Meet him at pier 9 after midnight.",
+     "acc": 1
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's cousin again.",
+     "acc": 1
+    }
+   ],
+   "extra": [],
+   "dialogFound": "8/8",
+   "dialogMeanAcc": 0.982,
+   "speakerOk": "5/8",
+   "phoneFound": "3/3",
+   "phoneMeanAcc": 1,
+   "extraEntries": 0
+  },
+  "L2": {
+   "frames": 25,
+   "seconds": 34.1,
+   "entries": 11,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 97,
+      "text": 64
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of four From the mill.",
+     "acc": 0.988,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "speakerOk": true
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "Cal: Hey, the boat guy wants cash only.",
+     "acc": 1
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "Cal: Meet him at pier 9 after midnight,",
+     "acc": 1
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "Cal: Don't bring Jason's Cousin again.",
+     "acc": 1
+    }
+   ],
+   "extra": [],
+   "dialogFound": "8/8",
+   "dialogMeanAcc": 0.995,
+   "speakerOk": "4/8",
+   "phoneFound": "3/3",
+   "phoneMeanAcc": 1,
+   "extraEntries": 0
+  },
+  "L3": {
+   "frames": 25,
+   "seconds": 47.2,
+   "entries": 5,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 122,
+      "text": 68
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern",
+     "acc": 0.294,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collnpsed last night.",
+     "acc": 0.982,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Rour From the mill",
+     "acc": 0.976,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: He said the old bridge to the Forest collnpsed last night.",
+     "acc": 0.267,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern",
+     "acc": 1,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody wihltecognize Sometheng boring i",
+     "acc": 0.895,
+     "speakerOk": true
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hout and mee! me at the mating",
+     "acc": 0.93,
+     "speakerOk": true
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern",
+     "acc": 0.07,
+     "speakerOk": false
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "(nic)",
+     "acc": 0
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "(nic)",
+     "acc": 0
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "(nic)",
+     "acc": 0
+    }
+   ],
+   "extra": [],
+   "dialogFound": "5/8",
+   "dialogMeanAcc": 0.677,
+   "speakerOk": "2/8",
+   "phoneFound": "0/3",
+   "phoneMeanAcc": 0,
+   "extraEntries": 0
+  },
+  "L4": {
+   "frames": 25,
+   "seconds": 41.2,
+   "entries": 0,
+   "detector": {
+    "mode": "worker",
+    "last": {
+     "status": "locked",
+     "ms": {
+      "detect": 123,
+      "text": 64
+     }
+    }
+   },
+   "lines": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "(nic)",
+     "acc": 0,
+     "speakerOk": false
+    }
+   ],
+   "msgs": [
+    {
+     "truth": "Hey, the boat guy wants cash only.",
+     "read": "(nic)",
+     "acc": 0
+    },
+    {
+     "truth": "Meet him at pier 9 after midnight.",
+     "read": "(nic)",
+     "acc": 0
+    },
+    {
+     "truth": "Don't bring Jason's cousin again.",
+     "read": "(nic)",
+     "acc": 0
+    }
+   ],
+   "extra": [],
+   "dialogFound": "0/8",
+   "dialogMeanAcc": 0,
+   "speakerOk": "0/8",
+   "phoneFound": "0/3",
+   "phoneMeanAcc": 0,
+   "extraEntries": 0
+  }
+ }
+}
