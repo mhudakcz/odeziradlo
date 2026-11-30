@@ -1,0 +1,563 @@
+{
+ "dialog": [
+  {
+   "speaker": "Mira",
+   "text": "Oh, you finally woke up! The village elder wants to see you right away."
+  },
+  {
+   "speaker": "Mira",
+   "text": "He said the old bridge to the forest collapsed last night."
+  },
+  {
+   "speaker": "Elder Toma",
+   "text": "Traveler, our supplies are running low. Please bring three sacks of flour from the mill."
+  },
+  {
+   "speaker": "Elder Toma",
+   "text": "Be careful near the river. Wolves have been seen after sunset."
+  },
+  {
+   "speaker": "Mira",
+   "text": "I will wait for you at the inn. Don't forget the lantern!"
+  },
+  {
+   "speaker": "Lucia",
+   "text": "We need a car that nobody will recognize. Something boring."
+  },
+  {
+   "speaker": "Jason",
+   "text": "Boring I can do. Give me an hour and meet me at the marina."
+  },
+  {
+   "speaker": "Lucia",
+   "text": "And keep your phone on this time. I'm serious."
+  }
+ ],
+ "phone": {
+  "sender": "Cal",
+  "messages": [
+   "Hey, the boat guy wants cash only.",
+   "Meet him at pier 9 after midnight.",
+   "Don't bring Jason's cousin again."
+  ]
+ },
+ "frames": 25,
+ "levels": {
+  "0": {
+   "files": [
+    "000.png",
+    "001.png",
+    "002.png",
+    "003.png",
+    "004.png",
+    "005.png",
+    "006.png",
+    "007.png",
+    "008.png",
+    "009.png",
+    "010.png",
+    "011.png",
+    "012.png",
+    "013.png",
+    "014.png",
+    "015.png",
+    "016.png",
+    "017.png",
+    "018.png",
+    "019.png",
+    "020.png",
+    "021.png",
+    "022.png",
+    "023.png",
+    "024.png"
+   ],
+   "corners": null,
+   "res": [
+    1280,
+    720
+   ],
+   "params": null
+  },
+  "1": {
+   "files": [
+    "000.jpg",
+    "001.jpg",
+    "002.jpg",
+    "003.jpg",
+    "004.jpg",
+    "005.jpg",
+    "006.jpg",
+    "007.jpg",
+    "008.jpg",
+    "009.jpg",
+    "010.jpg",
+    "011.jpg",
+    "012.jpg",
+    "013.jpg",
+    "014.jpg",
+    "015.jpg",
+    "016.jpg",
+    "017.jpg",
+    "018.jpg",
+    "019.jpg",
+    "020.jpg",
+    "021.jpg",
+    "022.jpg",
+    "023.jpg",
+    "024.jpg"
+   ],
+   "corners": [
+    [
+     138.7400225656038,
+     34.05949542360776
+    ],
+    [
+     1807.1471056298876,
+     101.20344028811019
+    ],
+    [
+     1791.2238092350133,
+     1013.448479785679
+    ],
+    [
+     121.48978480448977,
+     1022.3249548793074
+    ]
+   ],
+   "res": [
+    1920,
+    1080
+   ],
+   "params": {
+    "res": [
+     1920,
+     1080
+    ],
+    "tv": 0.88,
+    "skew": 0.04,
+    "rot": 1.0,
+    "blur": 0.7,
+    "noise": 4,
+    "moire": 0.05,
+    "glare": 0.25,
+    "light": 0.15,
+    "jpeg": 85
+   }
+  },
+  "2": {
+   "files": [
+    "000.jpg",
+    "001.jpg",
+    "002.jpg",
+    "003.jpg",
+    "004.jpg",
+    "005.jpg",
+    "006.jpg",
+    "007.jpg",
+    "008.jpg",
+    "009.jpg",
+    "010.jpg",
+    "011.jpg",
+    "012.jpg",
+    "013.jpg",
+    "014.jpg",
+    "015.jpg",
+    "016.jpg",
+    "017.jpg",
+    "018.jpg",
+    "019.jpg",
+    "020.jpg",
+    "021.jpg",
+    "022.jpg",
+    "023.jpg",
+    "024.jpg"
+   ],
+   "corners": [
+    [
+     201.7977742597652,
+     17.63752028621758
+    ],
+    [
+     1198.2605626961972,
+     107.26792493492309
+    ],
+    [
+     1175.1457769435583,
+     636.6835585155814
+    ],
+    [
+     174.663025767537,
+     639.1254379678596
+    ]
+   ],
+   "res": [
+    1280,
+    720
+   ],
+   "params": {
+    "res": [
+     1280,
+     720
+    ],
+    "tv": 0.8,
+    "skew": 0.08,
+    "rot": 2.5,
+    "blur": 1.1,
+    "noise": 8,
+    "moire": 0.1,
+    "glare": 0.45,
+    "light": 0.3,
+    "jpeg": 60
+   }
+  },
+  "3": {
+   "files": [
+    "000.jpg",
+    "001.jpg",
+    "002.jpg",
+    "003.jpg",
+    "004.jpg",
+    "005.jpg",
+    "006.jpg",
+    "007.jpg",
+    "008.jpg",
+    "009.jpg",
+    "010.jpg",
+    "011.jpg",
+    "012.jpg",
+    "013.jpg",
+    "014.jpg",
+    "015.jpg",
+    "016.jpg",
+    "017.jpg",
+    "018.jpg",
+    "019.jpg",
+    "020.jpg",
+    "021.jpg",
+    "022.jpg",
+    "023.jpg",
+    "024.jpg"
+   ],
+   "corners": [
+    [
+     173.10347517437913,
+     24.787352306192048
+    ],
+    [
+     850.5111566300197,
+     124.2311635779507
+    ],
+    [
+     826.2601790199271,
+     471.0363007788791
+    ],
+    [
+     141.60507896816682,
+     475.2354040729151
+    ]
+   ],
+   "res": [
+    960,
+    540
+   ],
+   "params": {
+    "res": [
+     960,
+     540
+    ],
+    "tv": 0.74,
+    "skew": 0.13,
+    "rot": 4.0,
+    "blur": 1.5,
+    "noise": 12,
+    "moire": 0.15,
+    "glare": 0.6,
+    "light": 0.4,
+    "jpeg": 45
+   }
+  },
+  "4": {
+   "files": [
+    "000.jpg",
+    "001.jpg",
+    "002.jpg",
+    "003.jpg",
+    "004.jpg",
+    "005.jpg",
+    "006.jpg",
+    "007.jpg",
+    "008.jpg",
+    "009.jpg",
+    "010.jpg",
+    "011.jpg",
+    "012.jpg",
+    "013.jpg",
+    "014.jpg",
+    "015.jpg",
+    "016.jpg",
+    "017.jpg",
+    "018.jpg",
+    "019.jpg",
+    "020.jpg",
+    "021.jpg",
+    "022.jpg",
+    "023.jpg",
+    "024.jpg"
+   ],
+   "corners": [
+    [
+     148.32820746131756,
+     14.586603381787882
+    ],
+    [
+     618.9663026411966,
+     112.5131319961274
+    ],
+    [
+     594.3702325920013,
+     346.5291065857589
+    ],
+    [
+     113.65663883775323,
+     344.4645434659672
+    ]
+   ],
+   "res": [
+    720,
+    405
+   ],
+   "params": {
+    "res": [
+     720,
+     405
+    ],
+    "tv": 0.7,
+    "skew": 0.17,
+    "rot": 6.0,
+    "blur": 1.9,
+    "noise": 16,
+    "moire": 0.2,
+    "glare": 0.75,
+    "light": 0.5,
+    "jpeg": 32
+   }
+  }
+ },
+ "roi": {
+  "dialog": {
+   "x": 0.05,
+   "y": 0.62,
+   "w": 0.9,
+   "h": 0.36
+  },
+  "phone": {
+   "x": 0.69,
+   "y": 0.04,
+   "w": 0.27,
+   "h": 0.63
+  }
+ },
+ "frameTruth": [
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "Oh, you finally woke up! The villag",
+   "full": false,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "Oh, you finally woke up! The village elder wants to see you right away.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "Oh, you finally woke up! The village elder wants to see you right away.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "He said the old bridge to the",
+   "full": false,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "He said the old bridge to the forest collapsed last night.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "He said the old bridge to the forest collapsed last night.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Elder Toma",
+   "text": "Traveler, our supplies are running low. Plea",
+   "full": false,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Elder Toma",
+   "text": "Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Elder Toma",
+   "text": "Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Elder Toma",
+   "text": "Be careful near the river. Wolv",
+   "full": false,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Elder Toma",
+   "text": "Be careful near the river. Wolves have been seen after sunset.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Elder Toma",
+   "text": "Be careful near the river. Wolves have been seen after sunset.",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "I will wait for you at the i",
+   "full": false,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "I will wait for you at the inn. Don't forget the lantern!",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "rpg",
+   "speaker": "Mira",
+   "text": "I will wait for you at the inn. Don't forget the lantern!",
+   "full": true,
+   "phone": []
+  },
+  {
+   "kind": "none",
+   "speaker": null,
+   "text": null,
+   "full": false,
+   "phone": []
+  },
+  {
+   "kind": "none",
+   "speaker": null,
+   "text": null,
+   "full": false,
+   "phone": []
+  },
+  {
+   "kind": "sub",
+   "speaker": "Lucia",
+   "text": "We need a car that nobody will recognize. Something boring.",
+   "full": true,
+   "phone": [
+    "Hey, the boat guy wants cash only."
+   ]
+  },
+  {
+   "kind": "sub",
+   "speaker": "Lucia",
+   "text": "We need a car that nobody will recognize. Something boring.",
+   "full": true,
+   "phone": [
+    "Hey, the boat guy wants cash only."
+   ]
+  },
+  {
+   "kind": "sub",
+   "speaker": "Jason",
+   "text": "Boring I can do. Give me an hour and meet me at the marina.",
+   "full": true,
+   "phone": [
+    "Hey, the boat guy wants cash only.",
+    "Meet him at pier 9 after midnight."
+   ]
+  },
+  {
+   "kind": "sub",
+   "speaker": "Jason",
+   "text": "Boring I can do. Give me an hour and meet me at the marina.",
+   "full": true,
+   "phone": [
+    "Hey, the boat guy wants cash only.",
+    "Meet him at pier 9 after midnight."
+   ]
+  },
+  {
+   "kind": "sub",
+   "speaker": "Lucia",
+   "text": "And keep your phone on this time. I'm serious.",
+   "full": true,
+   "phone": [
+    "Hey, the boat guy wants cash only.",
+    "Meet him at pier 9 after midnight.",
+    "Don't bring Jason's cousin again."
+   ]
+  },
+  {
+   "kind": "sub",
+   "speaker": "Lucia",
+   "text": "And keep your phone on this time. I'm serious.",
+   "full": true,
+   "phone": [
+    "Hey, the boat guy wants cash only.",
+    "Meet him at pier 9 after midnight.",
+    "Don't bring Jason's cousin again."
+   ]
+  },
+  {
+   "kind": "none",
+   "speaker": null,
+   "text": null,
+   "full": false,
+   "phone": [
+    "Hey, the boat guy wants cash only.",
+    "Meet him at pier 9 after midnight.",
+    "Don't bring Jason's cousin again."
+   ]
+  },
+  {
+   "kind": "none",
+   "speaker": null,
+   "text": null,
+   "full": false,
+   "phone": [
+    "Hey, the boat guy wants cash only.",
+    "Meet him at pier 9 after midnight.",
+    "Don't bring Jason's cousin again."
+   ]
+  }
+ ]
+}

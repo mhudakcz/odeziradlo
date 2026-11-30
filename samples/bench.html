@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><title>bench</title>
+<script src="../app/vendor/tesseract.min.js"></script>
+<script type="module">
+import { preprocess, toRGBA } from '../app/js/imageproc.js';
+import { homography, applyH, cleanOcrBlock, parsePhoneScreen } from '../app/js/core.js';
+const UNIT = [[0,0],[1,0],[1,1],[0,1]];
+let W = null;
+async function workers() {
+  if (W) return W; const base = new URL('../app/', location.href).href;
+  const mk = async psm => { const w = await Tesseract.createWorker('eng', 1, { workerPath: base+'vendor/worker.min.js', corePath: base+'vendor/core', langPath: base+'vendor/lang', gzip: true });
+    await w.setParameters({ tessedit_pageseg_mode: psm, preserve_interword_spaces: '1' }); return w; };
+  W = { dialog: await mk('6'), phone: await mk('4') }; return W;
+}
+async function loadImg(url) { const im = new Image(); im.src = url; await im.decode();
+  const c = document.createElement('canvas'); c.width = im.naturalWidth; c.height = im.naturalHeight;
+  const x = c.getContext('2d'); x.drawImage(im, 0, 0); return x.getImageData(0, 0, c.width, c.height); }
+// ocr(url, key, roi, corners|null, deskew, mode)
+window.ocr = async (url, key, roi, corners, deskew, mode, invert = 'auto') => {
+  const f = await loadImg(url); let H = null, r = roi;
+  if (corners) {
+    const Hs = homography(UNIT, corners);
+    if (deskew) H = Hs;
+    else { // bez narovnání: obdélníkový výřez (bounding box) stejné oblasti
+      const pts = [[r.x,r.y],[r.x+r.w,r.y],[r.x+r.w,r.y+r.h],[r.x,r.y+r.h]].map(([u,v]) => applyH(Hs,u,v));
+      const xs = pts.map(p=>p[0]), ys = pts.map(p=>p[1]);
+      r = { x: Math.min(...xs)/f.width, y: Math.min(...ys)/f.height, w: (Math.max(...xs)-Math.min(...xs))/f.width, h: (Math.max(...ys)-Math.min(...ys))/f.height };
+    }
+  }
+  const img = preprocess(f, r, H, { mode, scale: 2, sharpen: true, invert, minH: key === 'phone' ? +(new URLSearchParams(location.search).get('minh') || 700) : 0 });
+  const c = document.createElement('canvas'); c.width = img.w; c.height = img.h;
+  c.getContext('2d').putImageData(new ImageData(toRGBA(img), img.w, img.h), 0, 0);
+  const w = (await workers())[key];
+  const { data } = await w.recognize(c, {}, { text: true, blocks: key === 'phone' });
+  let text = data.text;
+  if (key === 'phone') text = data.blocks.flatMap(b => b.paragraphs.map(p => p.text.trim())).join('\n\n');
+  return { raw: text, conf: data.confidence, parsed: key === 'phone' ? parsePhoneScreen(text) : cleanOcrBlock(text), png: c.toDataURL() };
+};
+window.ready = true;
+</script>

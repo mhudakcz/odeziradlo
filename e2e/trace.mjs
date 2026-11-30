@@ -1,0 +1,18 @@
+import { chromium } from 'playwright'; import fs from 'node:fs'; import path from 'node:path';
+import { serve } from '/workspace/odeziradlo/e2e/serve.mjs';
+process.chdir('/workspace/odeziradlo');
+const truth = JSON.parse(fs.readFileSync('samples/out/truth.json', 'utf8'));
+const lv = +process.argv[2]; const L = truth.levels[lv];
+const { server, url } = await serve(); const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const page = await b.newPage({ viewport: { width: 1280, height: 900 } });
+await page.addInitScript(() => { localStorage.setItem('odez.settings', JSON.stringify({ intervalMs: 0, holdTicks: 1 })); localStorage.setItem('odez.rois', JSON.stringify({ phoneOn: true })); if (window.__c) localStorage.setItem('odez.corners', window.__c); });
+await page.goto(url + '/app/');
+if (L.corners) await page.evaluate(c => localStorage.setItem('odez.corners', c), JSON.stringify(L.corners.map(([x, y]) => [x / L.res[0], y / L.res[1]])));
+await page.reload();
+await page.setInputFiles('#fileInput', L.files.map(f => path.resolve(`samples/out/L${lv}/${f}`)));
+await page.waitForFunction(() => !document.querySelector('#btnRun').disabled);
+await page.click('#btnRun'); await page.waitForFunction(() => document.body.dataset.done === '1', null, { timeout: 600000 });
+const tr = await page.evaluate(() => window.odez.trace.filter(t => t.key === 'dialog'));
+for (const t of tr) console.log(t.tick, t.mode, t.inv, t.conf, t.score, JSON.stringify(t.text));
+console.log((await page.evaluate(() => window.odez.log.entries.map(e => e.text))).join('\n'));
+await b.close(); server.close();

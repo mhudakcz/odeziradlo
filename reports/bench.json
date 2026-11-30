@@ -1,0 +1,2514 @@
+{
+ "rows": [
+  {
+   "level": 0,
+   "deskew": false,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.931,
+   "dialogWordAcc": 0.806,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 0,
+   "deskew": false,
+   "mode": "otsu",
+   "dialogCharAcc": 0.935,
+   "dialogWordAcc": 0.809,
+   "speakerAcc": 0.5,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 0,
+   "deskew": false,
+   "mode": "gray",
+   "dialogCharAcc": 0.884,
+   "dialogWordAcc": 0.568,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 0,
+   "deskew": false,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.958,
+   "dialogWordAcc": 0.863,
+   "speakerAcc": 0.625,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": true,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.949,
+   "dialogWordAcc": 0.883,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": true,
+   "mode": "otsu",
+   "dialogCharAcc": 0.92,
+   "dialogWordAcc": 0.796,
+   "speakerAcc": 0.25,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": true,
+   "mode": "gray",
+   "dialogCharAcc": 0.923,
+   "dialogWordAcc": 0.674,
+   "speakerAcc": 0.5,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": true,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.966,
+   "dialogWordAcc": 0.905,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": false,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.858,
+   "dialogWordAcc": 0.879,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 1,
+   "phoneSender": null,
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": false,
+   "mode": "otsu",
+   "dialogCharAcc": 0.933,
+   "dialogWordAcc": 0.825,
+   "speakerAcc": 0.5,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": false,
+   "mode": "gray",
+   "dialogCharAcc": 0.937,
+   "dialogWordAcc": 0.665,
+   "speakerAcc": 0.625,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 1,
+   "deskew": false,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.968,
+   "dialogWordAcc": 0.922,
+   "speakerAcc": 0.625,
+   "phoneCharAcc": 1,
+   "phoneSender": null,
+   "phoneBubbles": 3
+  },
+  {
+   "level": 2,
+   "deskew": true,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.773,
+   "dialogWordAcc": 0.822,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 2,
+   "deskew": true,
+   "mode": "otsu",
+   "dialogCharAcc": 0.991,
+   "dialogWordAcc": 0.962,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 0.948,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 2,
+   "deskew": true,
+   "mode": "gray",
+   "dialogCharAcc": 0.973,
+   "dialogWordAcc": 0.849,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 2,
+   "deskew": true,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.993,
+   "dialogWordAcc": 0.983,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 1,
+   "phoneSender": "Cal",
+   "phoneBubbles": 3
+  },
+  {
+   "level": 2,
+   "deskew": false,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.931,
+   "dialogWordAcc": 0.881,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 2,
+   "deskew": false,
+   "mode": "otsu",
+   "dialogCharAcc": 0.993,
+   "dialogWordAcc": 0.983,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 2,
+   "deskew": false,
+   "mode": "gray",
+   "dialogCharAcc": 0.968,
+   "dialogWordAcc": 0.868,
+   "speakerAcc": 0.25,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 2,
+   "deskew": false,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.993,
+   "dialogWordAcc": 0.983,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": true,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.515,
+   "dialogWordAcc": 0.47,
+   "speakerAcc": 0.125,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": true,
+   "mode": "otsu",
+   "dialogCharAcc": 0.898,
+   "dialogWordAcc": 0.694,
+   "speakerAcc": 0.5,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": true,
+   "mode": "gray",
+   "dialogCharAcc": 0.967,
+   "dialogWordAcc": 0.907,
+   "speakerAcc": 0.5,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": true,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.967,
+   "dialogWordAcc": 0.907,
+   "speakerAcc": 0.5,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": false,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.489,
+   "dialogWordAcc": 0.44,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": false,
+   "mode": "otsu",
+   "dialogCharAcc": 0.862,
+   "dialogWordAcc": 0.637,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": false,
+   "mode": "gray",
+   "dialogCharAcc": 0.958,
+   "dialogWordAcc": 0.863,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 3,
+   "deskew": false,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.953,
+   "dialogWordAcc": 0.863,
+   "speakerAcc": 0.375,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": true,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.131,
+   "dialogWordAcc": 0.013,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": true,
+   "mode": "otsu",
+   "dialogCharAcc": 0.236,
+   "dialogWordAcc": 0.061,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": true,
+   "mode": "gray",
+   "dialogCharAcc": 0.266,
+   "dialogWordAcc": 0.063,
+   "speakerAcc": 0.125,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": true,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.219,
+   "dialogWordAcc": 0.054,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": false,
+   "mode": "adaptive",
+   "dialogCharAcc": 0.203,
+   "dialogWordAcc": 0,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": false,
+   "mode": "otsu",
+   "dialogCharAcc": 0.109,
+   "dialogWordAcc": 0.009,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": false,
+   "mode": "gray",
+   "dialogCharAcc": 0.106,
+   "dialogWordAcc": 0,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  },
+  {
+   "level": 4,
+   "deskew": false,
+   "mode": "ensemble",
+   "dialogCharAcc": 0.169,
+   "dialogWordAcc": 0,
+   "speakerAcc": 0,
+   "phoneCharAcc": 0,
+   "phoneSender": null,
+   "phoneBubbles": 0
+  }
+ ],
+ "examples": {
+  "L0-adaptive-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The villoge elder wants to see you right",
+     "acc": 0.882,
+     "pick": "adaptive conf 74"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Me said the old bridge to the Forest collapsed last night.",
+     "acc": 0.982,
+     "pick": "adaptive conf 72"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies ore running low. Please bring three sacks oF Aour From the mill.",
+     "acc": 0.965,
+     "pick": "adaptive conf 86"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be corefFul neor the river. Wolves hove been seen ofter I sunset.",
+     "acc": 0.883,
+     "pick": "adaptive/inv conf 78"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lontern!",
+     "acc": 0.963,
+     "pick": "adaptive/inv conf 91"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring:",
+     "acc": 1,
+     "pick": "adaptive/inv conf 85"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me:an hour:and meet me atthe marina. 4",
+     "acc": 0.912,
+     "pick": "adaptive/inv conf 71"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phonejon this time. I'm serious? SR I",
+     "acc": 0.86,
+     "pick": "adaptive/inv conf 69"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L0-otsu-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The villoge elder wants to see you right away.",
+     "acc": 0.956,
+     "pick": "otsu/inv conf 85"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Me said the old bridge to the Forest collapsed last night.",
+     "acc": 0.982,
+     "pick": "otsu conf 93"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Troveler, our supplies are running low. Please bring three socks of Aour From the mill.",
+     "acc": 0.953,
+     "pick": "otsu/inv conf 88"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Tomo: Be careful near the river. Wolves hove been seen after sunset.",
+     "acc": 0.983,
+     "pick": "otsu/inv conf 78"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "pick": "otsu/inv conf 88"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu/inv conf 91"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu conf 90"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: IY cIAFAnd]keeplyouriphonelonithisitimeYamiseriouis",
+     "acc": 0.605,
+     "pick": "otsu/inv conf 26"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "otsu conf 95"
+   }
+  },
+  "L0-gray-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Anoally woke up! The villoge elder wants to see you right oway.",
+     "acc": 0.926,
+     "pick": "gray conf 80"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Me said the old bridge £o the Forest collapsed last night.",
+     "acc": 0.965,
+     "pick": "gray/inv conf 89"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Troveler, our supplies are running low. Please bring three sacks oF four From the mill.",
+     "acc": 0.976,
+     "pick": "gray/inv conf 84"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Tomo: Be coreFul near the river. Wolves hove been seen oFter sunset.",
+     "acc": 0.95,
+     "pick": "gray/inv conf 84"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lontern!",
+     "acc": 0.963,
+     "pick": "gray conf 91"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: LUCIA: \\Welneed'aicarithatinobodyiwill recognize: Something boring.",
+     "acc": 0.789,
+     "pick": "gray conf 43"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring lican/do. Give mean/houriandimeetimeatithe marina",
+     "acc": 0.825,
+     "pick": "gray/inv conf 36"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: LIUCIATAnd keeplyouriphonelonithisitime'limiserious®",
+     "acc": 0.674,
+     "pick": "gray conf 6"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "gray conf 95"
+   }
+  },
+  "L0-ensemble-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The villoge elder wants to see you right away.",
+     "acc": 0.956,
+     "pick": "otsu/inv conf 85"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Me said the old bridge to the Forest collapsed last night.",
+     "acc": 0.982,
+     "pick": "otsu conf 93"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Troveler, our supplies are running low. Please bring three socks of Aour From the mill.",
+     "acc": 0.953,
+     "pick": "otsu/inv conf 88"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Tomo: Be coreFul near the river. Wolves hove been seen oFter sunset.",
+     "acc": 0.95,
+     "pick": "gray/inv conf 84"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lontern!",
+     "acc": 0.963,
+     "pick": "adaptive/inv conf 91"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu/inv conf 91"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu conf 90"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phonejon this time. I'm serious? SR I",
+     "acc": 0.86,
+     "pick": "adaptive/inv conf 69"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L1-adaptive-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Anally woke up! The villoge elder wants to see you right I oawoy.",
+     "acc": 0.897,
+     "pick": "adaptive/inv conf 73"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "adaptive/inv conf 72"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three I socks of Aour From the mill.",
+     "acc": 0.941,
+     "pick": "adaptive/inv conf 83"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after I sunset.",
+     "acc": 0.967,
+     "pick": "adaptive/inv conf 80"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "adaptive/inv conf 93"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring:",
+     "acc": 1,
+     "pick": "adaptive/inv conf 83"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me.an hour.and meet me at the marinas",
+     "acc": 0.947,
+     "pick": "adaptive/inv conf 77"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone:on this time. I'm serious. SN. I",
+     "acc": 0.86,
+     "pick": "adaptive/inv conf 73"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L1-otsu-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Anally woke up! The village elder wants to see you right awoy.",
+     "acc": 0.956,
+     "pick": "otsu/inv conf 80"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed lost night.",
+     "acc": 0.982,
+     "pick": "otsu/inv conf 84"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Traveler, our supplies are running low. Please bring three socks of Aour From the mill.",
+     "acc": 0.965,
+     "pick": "otsu conf 90"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be coreFul near the river. Wolves hove been seen after sunset.",
+     "acc": 0.967,
+     "pick": "otsu conf 87"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "otsu conf 88"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Cassese': We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu/inv conf 88"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Cnsemesssssnsmncd: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu/inv conf 86"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: IU CIAFAndIkeeplyouifphonelenithisitimeYimiseniotisy",
+     "acc": 0.512,
+     "pick": "otsu/inv conf 24"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "otsu conf 95"
+   }
+  },
+  "L1-gray-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right awoy.",
+     "acc": 0.956,
+     "pick": "gray/inv conf 74"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "gray conf 88"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Tomo: Traveler, our supplies are running low. Please bring three socks of Aour From the mill.",
+     "acc": 0.965,
+     "pick": "gray/inv conf 91"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be careful near the river. Wolves hove been seen after sunset.",
+     "acc": 0.983,
+     "pick": "gray conf 84"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "gray conf 92"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody/willirecognize.: Something boring\"",
+     "acc": 0.965,
+     "pick": "gray conf 45"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring/lican/do. Give: melanihouriand meetime atithe marina:",
+     "acc": 0.86,
+     "pick": "gray/inv conf 49"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: LUCIAZAndIkeeplyouriphonelonithisitime'limiserious",
+     "acc": 0.674,
+     "pick": "gray conf 29"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "gray conf 95"
+   }
+  },
+  "L1-ensemble-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Anally woke up! The village elder wants to see you right awoy.",
+     "acc": 0.956,
+     "pick": "otsu/inv conf 80"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "gray conf 88"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Tomo: Traveler, our supplies are running low. Please bring three socks of Aour From the mill.",
+     "acc": 0.965,
+     "pick": "gray/inv conf 91"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be coreFul near the river. Wolves hove been seen after sunset.",
+     "acc": 0.967,
+     "pick": "otsu conf 87"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "adaptive/inv conf 93"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Cassese': We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu/inv conf 88"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Cnsemesssssnsmncd: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu/inv conf 86"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone:on this time. I'm serious. SN. I",
+     "acc": 0.86,
+     "pick": "adaptive/inv conf 73"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L1-adaptive-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: iliopibtet ihn isimeiihtmbiaatiaield; (tigate aay Oh, you finally woke up! The village elder wants to see you right I oway.",
+     "acc": 0.25,
+     "pick": "adaptive/inv conf 59"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "adaptive/inv conf 70"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Trowveler, our supplies are running low. Please bring three socks of Aour From the mill.",
+     "acc": 0.941,
+     "pick": "adaptive/inv conf 77"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: F Be careful neor the river Wolves have been seen after I sunset.",
+     "acc": 0.917,
+     "pick": "adaptive/inv conf 70"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lontern!",
+     "acc": 0.963,
+     "pick": "adaptive/inv conf 85"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "adaptive/inv conf 86"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour:and meet me at the marinas.... ww",
+     "acc": 0.912,
+     "pick": "adaptive/inv conf 74"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone:on this time. I'm serious. sod",
+     "acc": 0.884,
+     "pick": "adaptive/inv conf 69"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L1-otsu-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnolly woke up! The village elder wants to see you right away.",
+     "acc": 0.956,
+     "pick": "otsu/inv conf 84"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed lost night.",
+     "acc": 0.982,
+     "pick": "otsu conf 89"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "otsu/inv conf 89"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be careful near the river. Wolves have been seen ofFter sunset.",
+     "acc": 0.967,
+     "pick": "otsu/inv conf 83"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "otsu conf 84"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu/inv conf 87"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu/inv conf 88"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: IY CIAFAndIkeeplyounphonelonithisitimeYimisenious",
+     "acc": 0.605,
+     "pick": "otsu conf 22"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "otsu conf 95"
+   }
+  },
+  "L1-gray-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "pick": "gray/inv conf 75"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed lost night.",
+     "acc": 0.982,
+     "pick": "gray conf 90"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks oF Alour From the mill.",
+     "acc": 0.988,
+     "pick": "gray conf 86"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be careful near the river. Wolves hove been seen after sunset.",
+     "acc": 0.983,
+     "pick": "gray conf 80"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "gray conf 89"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a/car:thatinobody/willirecognize.' Something boring.",
+     "acc": 0.912,
+     "pick": "gray/inv conf 49"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: BoringIlican do: Give. melanlhouriand/meetime atthe marina:",
+     "acc": 0.842,
+     "pick": "gray/inv conf 41"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keeplyouriphonelonithisitimelimiserious®",
+     "acc": 0.837,
+     "pick": "gray/inv conf 2"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "gray conf 95"
+   }
+  },
+  "L1-ensemble-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnolly woke up! The village elder wants to see you right away.",
+     "acc": 0.956,
+     "pick": "otsu/inv conf 84"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed lost night.",
+     "acc": 0.982,
+     "pick": "gray conf 90"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "otsu/inv conf 89"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Elder Toma: Be careful near the river. Wolves have been seen ofFter sunset.",
+     "acc": 0.967,
+     "pick": "otsu/inv conf 83"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you ot the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "gray conf 89"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu/inv conf 87"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu/inv conf 88"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone:on this time. I'm serious. sod",
+     "acc": 0.884,
+     "pick": "adaptive/inv conf 69"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's cousin again."
+    ],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L2-adaptive-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village sider wants to ses you right N away.",
+     "acc": 0.897,
+     "pick": "adaptive/inv conf 64"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Mira I; r Didcot To. He said the old bridge to the Forest collapsed last night.",
+     "acc": 0.667,
+     "pick": "adaptive/inv conf 68"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Le Se: Traveler, our supplies ars running low. Please bring three saoks of Aour From the mill.",
+     "acc": 0.953,
+     "pick": "adaptive/inv conf 66"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: 4 Be careful near the river. Wolves have been seen after 4 sunset.",
+     "acc": 0.933,
+     "pick": "adaptive/inv conf 65"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: Iwillwait For you at the inn. Don't Forget the lantern!",
+     "acc": 0.963,
+     "pick": "adaptive/inv conf 65"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lo Thyttralttete Ey: We need a car that nobody will recognize. Something boringit—e¢.~k",
+     "acc": 0.93,
+     "pick": "adaptive/inv conf 45"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Ct Etre: Boring I can do. Give me'an-hourand meet me at the Marina ssn. «x",
+     "acc": 0.842,
+     "pick": "adaptive/inv conf 60"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: CU TT RGITRERCH TTR I ad Cen EE Comm LUCIA: And keep your phone'on thistime. I'm serious! oa rao al",
+     "acc": 0,
+     "pick": "adaptive/inv conf 43"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L2-otsu-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "pick": "otsu conf 92"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "otsu conf 90"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "otsu/inv conf 93"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after sunset.",
+     "acc": 1,
+     "pick": "otsu/inv conf 93"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I willwait For you at the inn. Don't Forget the lantern!",
+     "acc": 0.981,
+     "pick": "otsu conf 90"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu conf 92"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu conf 90"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "pick": "otsu conf 88"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet Nm at pier 9 after mudneght.",
+     "Don't bring Jason's COUSIN agaN."
+    ],
+    "pick": "otsu/inv conf 80"
+   }
+  },
+  "L2-gray-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "pick": "gray conf 87"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "gray conf 91"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "gray conf 91"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after sunset.",
+     "acc": 1,
+     "pick": "gray/inv conf 92"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "pick": "gray conf 92"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car. that nobody,willrecognize. Something boring.",
+     "acc": 0.965,
+     "pick": "gray conf 44"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring l can do. Give me an hour;and meet me at the marina:",
+     "acc": 0.965,
+     "pick": "gray/inv conf 67"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your;phone on thisitime.l!m serious:",
+     "acc": 0.907,
+     "pick": "gray conf 30"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's COUSIN again."
+    ],
+    "pick": "gray conf 87"
+   }
+  },
+  "L2-ensemble-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "pick": "otsu conf 92"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "gray conf 91"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "otsu/inv conf 93"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after sunset.",
+     "acc": 1,
+     "pick": "otsu/inv conf 93"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "pick": "gray conf 92"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu conf 92"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu conf 90"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "pick": "otsu conf 88"
+    }
+   ],
+   "phone": {
+    "sender": "Cal",
+    "bubbles": [
+     "Hey, the boat guy wants cash only.",
+     "Meet him at pier 9 after midnight.",
+     "Don't bring Jason's COUSIN again."
+    ],
+    "pick": "gray conf 87"
+   }
+  },
+  "L2-adaptive-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh. you Rnally woke up! The village elder wants to see you right",
+     "acc": 0.897,
+     "pick": "adaptive/inv conf 63"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "adaptive/inv conf 54"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three; sooks of Rour From the mill.",
+     "acc": 0.953,
+     "pick": "adaptive/inv conf 67"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after 4 sunset.",
+     "acc": 0.967,
+     "pick": "adaptive/inv conf 83"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: 1willwait For you at the inn. Don't Forget the lantern!",
+     "acc": 0.944,
+     "pick": "adaptive/inv conf 76"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will récognize. Something boring:t—.",
+     "acc": 0.965,
+     "pick": "adaptive/inv conf 81"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina-—--",
+     "acc": 1,
+     "pick": "adaptive/inv conf 68"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone'on this time. I'm serious. Weal ao. al",
+     "acc": 0.721,
+     "pick": "adaptive/inv conf 71"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L2-otsu-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "pick": "otsu conf 88"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night.",
+     "acc": 1,
+     "pick": "otsu conf 89"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "otsu conf 93"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river Wolves have been seen after sunset.",
+     "acc": 1,
+     "pick": "otsu/inv conf 92"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "pick": "otsu conf 92"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu conf 95"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu conf 95"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "pick": "otsu conf 95"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "otsu conf 95"
+   }
+  },
+  "L2-gray-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "pick": "gray conf 87"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night,",
+     "acc": 1,
+     "pick": "gray conf 92"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "gray conf 93"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river. Wolves have been seen after sunset.",
+     "acc": 1,
+     "pick": "gray conf 91"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "pick": "gray conf 94"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: LUCIA::\\We need a car; that nobody,will recognize: Something boring:",
+     "acc": 0.895,
+     "pick": "gray/inv conf 69"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring /l/can do. Give me an hour,and meet me at the marina:",
+     "acc": 0.947,
+     "pick": "gray/inv conf 72"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: 'And keep your.phone on this time: lm serious",
+     "acc": 0.953,
+     "pick": "gray conf 39"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "gray conf 95"
+   }
+  },
+  "L2-ensemble-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Rnally woke up! The village elder wants to see you right away.",
+     "acc": 0.971,
+     "pick": "otsu conf 88"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night,",
+     "acc": 1,
+     "pick": "gray conf 92"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill.",
+     "acc": 0.976,
+     "pick": "otsu conf 93"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river Wolves have been seen after sunset.",
+     "acc": 1,
+     "pick": "otsu/inv conf 92"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will wait For you at the inn. Don't Forget the lantern!",
+     "acc": 1,
+     "pick": "gray conf 94"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "acc": 1,
+     "pick": "otsu conf 95"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "acc": 1,
+     "pick": "otsu conf 95"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time. I'm serious.",
+     "acc": 1,
+     "pick": "otsu conf 95"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L3-adaptive-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Mire I pe eS, to oi! gl On. you Anaily woke up! The ViBage sider WERE te See you Feet jl owoy",
+     "acc": 0.353,
+     "pick": "adaptive/inv conf 46"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: Ji Mo 00id the oid bridge 80 hs Furant sUlapees ust MPA, SANT",
+     "acc": 0.491,
+     "pick": "adaptive conf 39"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Cow Tee Tees: Traveler. sur supplies are running lem. Meese Oring tee sacks of Aour from the mill",
+     "acc": 0.871,
+     "pick": "adaptive/inv conf 49"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: fa Lol eo L JS Oo carefui near the river. shes have VOSA Soon efter Unset.",
+     "acc": 0.517,
+     "pick": "adaptive/inv conf 41"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: Hl i 4 aad SER LAN",
+     "acc": 0.241,
+     "pick": "adaptive/inv conf 40"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: ri i Rainy AI oo LUCIA We need a car that nobody wii recognize Somethung DOr Ing teem cs",
+     "acc": 0.368,
+     "pick": "adaptive/inv conf 41"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring! can do Gre me an hout snd mee! me at the maton Sam iif",
+     "acc": 0.719,
+     "pick": "adaptive/inv conf 55"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Coa: Loaves LUCIA And keep you phone on this tne I'm saviour",
+     "acc": 0.558,
+     "pick": "adaptive/inv conf 49"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L3-otsu-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: On. you Analy wole up! The vila ge sider wert s te ses you Fert away.",
+     "acc": 0.735,
+     "pick": "otsu conf 58"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the oid bridge to the Forest colnpsed Rat Nght",
+     "acc": 0.895,
+     "pick": "otsu/inv conf 74"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Cider Tome: Traveler. our suppile s are running bw Pease trang three sacks of Aour from the milk",
+     "acc": 0.871,
+     "pick": "otsu/inv conf 67"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "Gowrrme: Oe careful near the river Woes have been peer aM er sunset.",
+     "acc": 0.883,
+     "pick": "otsu conf 50"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: will wait for you at the inn Don't Forget the lantern",
+     "acc": 0.963,
+     "pick": "otsu/inv conf 67"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a cai that nobody wili recognize Something boring",
+     "acc": 0.965,
+     "pick": "otsu conf 72"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do Grve me an hout and meet me 21 the mana",
+     "acc": 0.895,
+     "pick": "otsu/inv conf 64"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this tyme I'm serious",
+     "acc": 0.977,
+     "pick": "otsu/inv conf 69"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "otsu conf 0"
+   }
+  },
+  "L3-gray-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Analy woke up! The Vilage sider Wants to see you Mgt away.",
+     "acc": 0.868,
+     "pick": "gray conf 66"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night",
+     "acc": 1,
+     "pick": "gray/inv conf 77"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Lider Toma: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill",
+     "acc": 0.976,
+     "pick": "gray conf 76"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river Wolves have Deen seen after sunset.",
+     "acc": 0.983,
+     "pick": "gray conf 77"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will walt For you at the inn. Don't Forget the lantern",
+     "acc": 0.981,
+     "pick": "gray conf 81"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize Something boring",
+     "acc": 1,
+     "pick": "gray conf 77"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do: Give me an hout and mee! me at the mating",
+     "acc": 0.93,
+     "pick": "gray/inv conf 80"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time I'm serious",
+     "acc": 1,
+     "pick": "gray/inv conf 74"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "gray conf 0"
+   }
+  },
+  "L3-ensemble-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh, you Analy woke up! The Vilage sider Wants to see you Mgt away.",
+     "acc": 0.868,
+     "pick": "gray conf 66"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the old bridge to the Forest collapsed last night",
+     "acc": 1,
+     "pick": "gray/inv conf 77"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Lider Toma: Traveler, our supplies are running low. Please bring three sacks of Aour From the mill",
+     "acc": 0.976,
+     "pick": "gray conf 76"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river Wolves have Deen seen after sunset.",
+     "acc": 0.983,
+     "pick": "gray conf 77"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will walt For you at the inn. Don't Forget the lantern",
+     "acc": 0.981,
+     "pick": "gray conf 81"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize Something boring",
+     "acc": 1,
+     "pick": "gray conf 77"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do: Give me an hout and mee! me at the mating",
+     "acc": 0.93,
+     "pick": "gray/inv conf 80"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time I'm serious",
+     "acc": 1,
+     "pick": "gray/inv conf 74"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L3-adaptive-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh. you Analy woke",
+     "acc": 0.235,
+     "pick": "adaptive/inv conf 57"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: a! NO 2010 the e19 brides $0 th Perens setupeesinst amt. I vw aemnnm—",
+     "acc": 0.228,
+     "pick": "adaptive conf 27"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Trowveler eur suppers ere runing ow. ease trrg vee socks of four from the mil.",
+     "acc": 0.765,
+     "pick": "adaptive/inv conf 57"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Cioor Yome I I oan 09 0a, ef Near the river shes have bean seen over sunset.",
+     "acc": 0.467,
+     "pick": "adaptive/inv conf 35"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: Sul wait For you at She ia, Sor Arges to eaters ER, BG Pr. oy rrsreecasaemesenyeid I",
+     "acc": 0.056,
+     "pick": "adaptive conf 35"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Berr A Lar: Weneedacar that nobody wii recognize Something borng-",
+     "acc": 0.895,
+     "pick": "adaptive/inv conf 47"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Le Sey Cd: bran ge BERRA SN LE JASON Boring 1can do Gre me an hour and meet me at the mang df",
+     "acc": 0.386,
+     "pick": "adaptive/inv conf 56"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Come: And keep your phone on this tyme i'm serous LS",
+     "acc": 0.884,
+     "pick": "adaptive/inv conf 65"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L3-otsu-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: OR. you Analy woke Lp! The Wage sider wants te see you rere away.",
+     "acc": 0.765,
+     "pick": "otsu conf 63"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the oid bridge to the Forest colnpsed st grt",
+     "acc": 0.86,
+     "pick": "otsu/inv conf 68"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Troveier. our supplies are running low Pease org three sacks of four From the mi",
+     "acc": 0.894,
+     "pick": "otsu/inv conf 61"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: 80 001 eF Ul Near the Fiver IOMes have been seen over sunset.",
+     "acc": 0.767,
+     "pick": "otsu conf 38"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I wih walt For You ot the IN Don't Forget the lenterw",
+     "acc": 0.87,
+     "pick": "otsu conf 68"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that noboay nditecognize Sometteng boring",
+     "acc": 0.842,
+     "pick": "otsu/inv conf 63"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring 1can do Geve me an hour and meet me at the marina",
+     "acc": 0.947,
+     "pick": "otsu conf 71"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this trme i'm serous",
+     "acc": 0.953,
+     "pick": "otsu/inv conf 73"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "otsu conf 95"
+   }
+  },
+  "L3-gray-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh. you Anally woke Up! The Vilage sider wants to see you pnt away.",
+     "acc": 0.868,
+     "pick": "gray/inv conf 69"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He 30id the oid bridge to the Forest colapsediast night",
+     "acc": 0.895,
+     "pick": "gray conf 67"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler. our supplies are running low Pease bring three sacks of Aour From the mil.",
+     "acc": 0.953,
+     "pick": "gray conf 77"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river Wolves have bean seen after sunset.",
+     "acc": 0.983,
+     "pick": "gray conf 73"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will walt For you at the Inn. Don't Forget the lantern",
+     "acc": 0.981,
+     "pick": "gray conf 75"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize Something boring",
+     "acc": 1,
+     "pick": "gray/inv conf 72"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do Give me an hout and meet me at the marina",
+     "acc": 0.982,
+     "pick": "gray/inv conf 82"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time I'm serious",
+     "acc": 1,
+     "pick": "gray/inv conf 80"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "gray conf 95"
+   }
+  },
+  "L3-ensemble-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: Oh. you Anally woke Up! The Vilage sider wants to see you pnt away.",
+     "acc": 0.868,
+     "pick": "gray/inv conf 69"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: He said the oid bridge to the Forest colnpsed st grt",
+     "acc": 0.86,
+     "pick": "otsu/inv conf 68"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Traveler. our supplies are running low Pease bring three sacks of Aour From the mil.",
+     "acc": 0.953,
+     "pick": "gray conf 77"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Be careful near the river Wolves have bean seen after sunset.",
+     "acc": 0.983,
+     "pick": "gray conf 73"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I will walt For you at the Inn. Don't Forget the lantern",
+     "acc": 0.981,
+     "pick": "gray conf 75"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Lucia: We need a car that nobody will recognize Something boring",
+     "acc": 1,
+     "pick": "gray/inv conf 72"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Boring I can do Give me an hout and meet me at the marina",
+     "acc": 0.982,
+     "pick": "gray/inv conf 82"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucia: And keep your phone on this time I'm serious",
+     "acc": 1,
+     "pick": "gray/inv conf 80"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L4-adaptive-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "Maal: oO prio rapanatyhtaguys ore",
+     "acc": 0.191,
+     "pick": "adaptive conf 29"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "adaptive/inv conf 36"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Vent ar grit re lp a TREIVUtY Sve CA \"x",
+     "acc": 0.247,
+     "pick": "adaptive/inv conf 43"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: carey me' U9 SN GgPig dia flr I ang",
+     "acc": 0.25,
+     "pick": "adaptive/inv conf 24"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: rr 1 xX rr",
+     "acc": 0.111,
+     "pick": "adaptive/inv conf 34"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: JR TTE BS asamp FR To RUCK A ra, ARIAT SS sah shims ~ SURE. V3 BEN,",
+     "acc": 0.123,
+     "pick": "adaptive conf 27"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "∅: hi wT LL. Yo XO",
+     "acc": 0.105,
+     "pick": "adaptive/inv conf 39"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: JE",
+     "acc": 0.023,
+     "pick": "adaptive/inv conf 38"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 0"
+   }
+  },
+  "L4-otsu-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: hag a a",
+     "acc": 0.103,
+     "pick": "otsu conf 18"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: ee",
+     "acc": 0.035,
+     "pick": "otsu/inv conf 35"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "Slr Sy: Ponta oF hese US wy tp Fra uty Sve 00g of Gag Nes Vo 08",
+     "acc": 0.259,
+     "pick": "otsu conf 41"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: eared We? 49 For Bete Soe Sg Fe noon.",
+     "acc": 0.35,
+     "pick": "otsu/inv conf 19"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I lef ent for pw at Vo Bn ber § Or pt Wo abow",
+     "acc": 0.426,
+     "pick": "otsu conf 49"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: \"ee ra oo a vo AWW Were 8p Pg remy so ® yt Sa © omy",
+     "acc": 0.298,
+     "pick": "otsu conf 28"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Bs: i. Ye corer",
+     "acc": 0.14,
+     "pick": "otsu conf 22"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: AW Andeoow gv vv: = @9 © ume we ce",
+     "acc": 0.279,
+     "pick": "otsu/inv conf 23"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "otsu conf 0"
+   }
+  },
+  "L4-gray-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "gray conf 37"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: ERE I",
+     "acc": 0.088,
+     "pick": "gray/inv conf 42"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Pont: br Byres vt come g me PO 08 2, ee eng of Sag Fram Ve al",
+     "acc": 0.329,
+     "pick": "gray conf 29"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: 00 rol We MR FE Brn fa EE eh Fr Prey:",
+     "acc": 0.35,
+     "pick": "gray/inv conf 32"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I of gull for pow ot the Bn Bon I Sid Ve wt ow",
+     "acc": 0.463,
+     "pick": "gray conf 54"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Luc: We beth (0 PE Fwy aw pet Se ey Cl I",
+     "acc": 0.281,
+     "pick": "gray conf 31"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jason: Botan iy 10 85 Lat #6 ov ne all sat 0s Fine PN ax\"",
+     "acc": 0.316,
+     "pick": "gray conf 28"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Cacm: Art eeen phy Sry So are TE e— j zm - He",
+     "acc": 0.302,
+     "pick": "gray conf 27"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "gray conf 0"
+   }
+  },
+  "L4-ensemble-deskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "Maal: oO prio rapanatyhtaguys ore",
+     "acc": 0.191,
+     "pick": "adaptive conf 29"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: ERE I",
+     "acc": 0.088,
+     "pick": "gray/inv conf 42"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Vent ar grit re lp a TREIVUtY Sve CA \"x",
+     "acc": 0.247,
+     "pick": "adaptive/inv conf 43"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: 00 rol We MR FE Brn fa EE eh Fr Prey:",
+     "acc": 0.35,
+     "pick": "gray/inv conf 32"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: I of gull for pow ot the Bn Bon I Sid Ve wt ow",
+     "acc": 0.463,
+     "pick": "gray conf 54"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "Luc: We beth (0 PE Fwy aw pet Se ey Cl I",
+     "acc": 0.281,
+     "pick": "gray conf 31"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "∅: hi wT LL. Yo XO",
+     "acc": 0.105,
+     "pick": "adaptive/inv conf 39"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: JE",
+     "acc": 0.023,
+     "pick": "adaptive/inv conf 38"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 0"
+   }
+  },
+  "L4-adaptive-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "Ei Br: BN Ata IE Md \"n le",
+     "acc": 0.176,
+     "pick": "adaptive conf 31"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: EEE \"Ne RB",
+     "acc": 0.123,
+     "pick": "adaptive/inv conf 50"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Pet ar epee 0t ean a",
+     "acc": 0.165,
+     "pick": "adaptive/inv conf 33"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: 0 Sores anes won roe aungpe a OuRgey.",
+     "acc": 0.317,
+     "pick": "adaptive/inv conf 27"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: Ie amt A pov es to on owt vgn come m—",
+     "acc": 0.352,
+     "pick": "adaptive/inv conf 12"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: IRC J WO rete 0 (0 m0 came, it 0 gut wom",
+     "acc": 0.193,
+     "pick": "adaptive/inv conf 28"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "∅: oor Sa El TSE am trun mn LZ >A",
+     "acc": 0.298,
+     "pick": "adaptive conf 28"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "adaptive/inv conf 34"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  },
+  "L4-otsu-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: See - OL",
+     "acc": 0.074,
+     "pick": "otsu conf 29"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "otsu conf 4"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "otsu conf 0"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Gtr Sug",
+     "acc": 0.083,
+     "pick": "otsu/inv conf 31"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "otsu conf 0"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: 1A WO Rett 600 scam co o gut wu Domy vey",
+     "acc": 0.211,
+     "pick": "otsu/inv conf 28"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Jann: Bt og ic 00 0r (nto oo em vo Poe",
+     "acc": 0.298,
+     "pick": "otsu/inv conf 28"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Tac: Ano cces SE",
+     "acc": 0.209,
+     "pick": "otsu conf 24"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "otsu conf 95"
+   }
+  },
+  "L4-gray-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "gray/inv conf 46"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: td",
+     "acc": 0.035,
+     "pick": "gray/inv conf 28"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "gray conf 0"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Sm ty at",
+     "acc": 0.083,
+     "pick": "gray conf 29"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "gray conf 0"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: afl 8 reg oT",
+     "acc": 0.158,
+     "pick": "gray conf 40"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "Ts: Bet ong is 07 08 Cone vn ny",
+     "acc": 0.246,
+     "pick": "gray conf 26"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "Lucm: Ano eovn str ones mo we",
+     "acc": 0.326,
+     "pick": "gray conf 33"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "gray conf 95"
+   }
+  },
+  "L4-ensemble-nodeskew": {
+   "dialog": [
+    {
+     "truth": "Mira: Oh, you finally woke up! The village elder wants to see you right away.",
+     "read": "Ei Br: BN Ata IE Md \"n le",
+     "acc": 0.176,
+     "pick": "adaptive conf 31"
+    },
+    {
+     "truth": "Mira: He said the old bridge to the forest collapsed last night.",
+     "read": "∅: EEE \"Ne RB",
+     "acc": 0.123,
+     "pick": "adaptive/inv conf 50"
+    },
+    {
+     "truth": "Elder Toma: Traveler, our supplies are running low. Please bring three sacks of flour from the mill.",
+     "read": "∅: Pet ar epee 0t ean a",
+     "acc": 0.165,
+     "pick": "adaptive/inv conf 33"
+    },
+    {
+     "truth": "Elder Toma: Be careful near the river. Wolves have been seen after sunset.",
+     "read": "∅: Gtr Sug",
+     "acc": 0.083,
+     "pick": "otsu/inv conf 31"
+    },
+    {
+     "truth": "Mira: I will wait for you at the inn. Don't forget the lantern!",
+     "read": "∅: Ie amt A pov es to on owt vgn come m—",
+     "acc": 0.352,
+     "pick": "adaptive/inv conf 12"
+    },
+    {
+     "truth": "Lucia: We need a car that nobody will recognize. Something boring.",
+     "read": "∅: afl 8 reg oT",
+     "acc": 0.158,
+     "pick": "gray conf 40"
+    },
+    {
+     "truth": "Jason: Boring I can do. Give me an hour and meet me at the marina.",
+     "read": "∅: oor Sa El TSE am trun mn LZ >A",
+     "acc": 0.298,
+     "pick": "adaptive conf 28"
+    },
+    {
+     "truth": "Lucia: And keep your phone on this time. I'm serious.",
+     "read": "∅: ",
+     "acc": 0,
+     "pick": "adaptive/inv conf 34"
+    }
+   ],
+   "phone": {
+    "sender": null,
+    "bubbles": [],
+    "pick": "adaptive conf 95"
+   }
+  }
+ }
+}

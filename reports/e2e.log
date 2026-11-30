@@ -1,0 +1,7 @@
+L0: 8/8 replik (ø 0.967), mluvčí 5/8, SMS 3/3 (ø 1), navíc 0, 59.4s
+L1: 7/8 replik (ø 0.872), mluvčí 3/8, SMS 3/3 (ø 1), navíc 0, 91.6s
+L2: 8/8 replik (ø 0.997), mluvčí 3/8, SMS 3/3 (ø 0.939), navíc 0, 157.5s
+LLM mock OK: true https://llm.mock.invalid/v1/chat/completions
+L3: 7/8 replik (ø 0.881), mluvčí 3/8, SMS 0/3 (ø 0), navíc 0, 43.6s
+L4: 0/8 replik (ø 0), mluvčí 0/8, SMS 0/3 (ø 0), navíc 0, 45.6s
+Video L2: 11 řádků

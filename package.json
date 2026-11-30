@@ -1,0 +1,20 @@
+{
+  "name": "odeziradlo",
+  "version": "1.0.0",
+  "description": "Odezírátko – demo čtení herních titulků přes kameru mobilu",
+  "scripts": {
+    "test": "vitest run",
+    "bench": "node e2e/bench.mjs",
+    "e2e": "node e2e/app.e2e.mjs",
+    "serve": "node e2e/serve.mjs 8123"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.65.1",
+    "tesseract.js": "^5.1.1",
+    "vitest": "^2.1.9"
+  }
+}
